@@ -18,5 +18,11 @@ void test_validate_my_username()
      * TODO: Replace the line below with your code here as described above to verify your /conf/username.txt 
      * config file and my_username() functions are setup properly
      */
-    TEST_ASSERT_TRUE_MESSAGE(false,"AESD students, please fix me!");
+    char usr_name[20] ={0};
+    char file_name[20] ={0};
+
+    strcpy(usr_name,my_username());
+    strcpy(file_name,malloc_username_from_conf_file());
+
+    TEST_ASSERT_TRUE_MESSAGE(strcmp(usr_name,file_name),"AESD students, please fix me!");
 }
